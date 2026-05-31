@@ -13,7 +13,7 @@ class Booking:
     # store booking information
     booked = {
       "passenger": self.passenger,
-      "selcted bus": self.selected_bus,
+      "selected bus": self.selected_bus,
       "route": self.route,
       "travel date": self.travel_date,
       "seat number": self.seat_number,
