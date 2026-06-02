@@ -34,19 +34,26 @@ def book_seat(passenger_name, selected_bus, route, travel_date, phone_number, av
     
     
     # assign seat number
-    seat_number = generate_seat_number(available_seats)
-    
-    # assign booking id
-    booking_id = generate_booking_id()
-    
-    # create booking info
-    book = Booking(passenger_name, selected_bus, route, travel_date, seat_number, booking_id, phone_number)
-    book_sample = book.booking_info()
-    print("\nBooking sucessful✓")
-    print(f"Booking ID: {booking_id}")
-    print(f"Seat Number: {seat_number}\n")
-    return book_sample
-    
+    #check for invalid input
+    try:
+        seat_number  = generate_seat_number(available_seats)
+        
+        # assign booking id
+        booking_id = generate_booking_id()
+        
+        # create booking info
+        book = Booking(passenger_name, selected_bus, route, travel_date, seat_number, booking_id, phone_number)
+        book_sample = book.booking_info()
+        print("\nBooking sucessful✓")
+        print(f"Booking ID: {booking_id}")
+        print(f"Seat Number: {seat_number}\n")
+        return book_sample
+        
+    except ValueError:
+        message = ("\nInvalid input for available seats; input must only be a  number from 0 upward.")
+        print(message)
+        return 
+        
     
 # FEATURE4– VIEW BOOKING
 def view_booking(booking_id, booked_seats):
