@@ -32,7 +32,7 @@ while True:
         
         # continue adding bus or stop
         while True:
-            continue_adding_bus = input("contiue adding bus? (Yes/No): ")
+            continue_adding_bus = input("\ncontiue adding bus? (Yes/No): ")
             if continue_adding_bus.lower() == "no":
                 break
             elif continue_adding_bus.lower() == "yes":
@@ -60,7 +60,7 @@ while True:
         
         #contiue booking seat
         while True:
-            continue_booking_seat = input("continue booking seat (Yes/No): ")
+            continue_booking_seat = input("\ncontinue booking seat (Yes/No): ")
             #check
             if continue_booking_seat.lower() == "no":
                 break
@@ -85,6 +85,6 @@ while True:
     
     
     #perform another feature
-    elif command_for_feature == "6" or coomand_for_feature.lower() =="exit":
+    elif command_for_feature == "6" or command_for_feature.lower() =="exit":
         print("Good Bye!")
         break
